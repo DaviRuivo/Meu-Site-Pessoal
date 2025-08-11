@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Blog Pessoal - Davi.R</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1 class="titulo-principal">Olá, eu sou Davi!</h1>
+        <nav>
+            <ul class="main-nav">
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#sobre mim">Sobre Mim</a></li>
+                <li><a href="#habilidade">Habilidades</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <section id="sobre mim" class="intro-section">
+            <h2>Sobre Mim</h2>
+            <img src="minha foto.jpg" alt="Foto de Davi" width="200" class="foto-perfil">
+            <p>Este é meu blog pessoal. Aqui você encontrará um pouco sobre mim e meus interesses.</p>
+            <hr>
+            <p>Estou aprendendo <strong>HTML</strong> e <em>CSS</em> e estou animado para criar meus projetos!</p>
+            <p class="paragrafo-destaque">Este paragrafo é um destaque para mostrar as novas funcionalidades que estou aprendendo</p>
+            <div style="clear:both;"></div> </section>
+
+        <section class="links-e-listas">
+            <h2>Links interessantes</h2>
+            <p> Visite meu <a href="https://github.com/DaviRuivo" target=" _blank">Github</a>.</p>
+
+            <h2>Meus Hobbies</h2>
+            <ul>
+                <li>Desenhar</li>
+                <li>Jogar video games e RPG</li>
+                <li>Academia</li>
+            </ul>
+
+            <h2>Jogos Favoritos</h2>
+            <ol>
+                <li>Sea of Stars</li>
+                <li>Cave Story+</li>
+                <li>Katana Zero</li>
+                <li>Hollow Knight</li>
+                <li>Five Nights at Freddy's: Into the Pit</li>
+            </ol>
+        </section>
+
+        <section id="habilidade">
+            <h2>Minhas Habilidades</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Área</th>
+                        <th>Nível</th>
+                        <th>Interesse</th>
+                    </tr>
+                </thead>
+                <body>
+                    <tr>
+                        <td>HTML</td>
+                        <td>Intermediário</td>
+                        <td>Alto</td>
+                    </tr>
+                    <tr>
+                        <td>CSS</td>
+                        <td>Iniciante</td>
+                        <td>Médio</td>
+                    </tr>
+                    <tr>
+                        <td>Banco de Dados</td>
+                        <td>Iniciante</td>
+                        <td>Baixo</td>
+                    </tr>
+                    <tr>
+                        <td>Back-end (Mode.js)</td>
+                        <td>Introdução</td>
+                        <td>Alto</td>
+                    </tr>
+                    <tr>
+                        <td>Desenho</td>
+                        <td>Intermediário</td>
+                        <td>Alto</td>
+                    </tr>
+                </body>
+            </table>
+        </section>
+
+        <section id="interesses">
+            <h2>Meus Interesses</h2>
+            <div class="interesses-container">
+                <div class="iteresse-item">
+                    <h3>Tecnologia e Programação</h3>
+                    <p>Adoro aprender sobre novas linguagens de programação, frameworks e o futuro da tecnologia</p>
+                </div>
+                <div class="interesse-item destaque-interesse">
+                    <h3>Ilustração e Artes</h3>
+                    <p>Gosto de desenhar e aprender varios estilos e vertentes da ilustração</p>
+                </div>
+                <div class="Interesse-item">
+                    <h3>Games</h3>
+                    <P>Jogar e programar games, futuramente quero lançar o meu próprio jogo</P>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato">
+            <h2>Entre em Contato</h2>
+            <form action="#" method="post" class="contact-form">
+                <div class="form-group">
+                    <label for="nome">Nome:</label>
+                    <Input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="seu@gmail.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="assunto">Assunto:</label>
+                    <select id="assunto" name="assunto">
+                        <option value="">Selecione um assunto</option>
+                        <option value="duvida">Dúvida</option>
+                        <option value="sugestao">Sugestão</option>
+                        <option value="outro">Outro</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="mensagem">Mensagem:</label>
+                    <textarea id="mensagem" name="mensagem" rows="6" placeholder="Digite sua mensagem aqui..."></textarea>
+                </div>
+
+                <button type="submit">Enviar Mensagem</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>$copy; 2025 Davi. Todos os direitos reservados.</p>
+        <p>Desenvolvido com 😴</p>
+    </footer>
+</body>
+</html>
+
+
+
+    
